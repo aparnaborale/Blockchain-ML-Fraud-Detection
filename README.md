@@ -1,4 +1,4 @@
- Fraud Detection using Machine Learning & Blockchain
+Fraud Detection using Machine Learning & Blockchain
 
 ## Overview
 This project focuses on detecting fraudulent transactions using machine learning and securing data using blockchain technology.
